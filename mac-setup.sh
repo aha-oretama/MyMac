@@ -11,6 +11,10 @@ defaults write NSGlobalDomain AppleShowScrollBars -string "Always"
 # Trackpad
 defaults write NSGlobalDomain com.apple.swipescrolldirection -bool false
 
+# Keyboard
+## Use F1, F2, etc. as standard function keys
+defaults write NSGlobalDomain com.apple.keyboard.fnState -bool true
+
 ## Open spotlight by option + space
 defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 64 "
 <dict>
@@ -51,6 +55,10 @@ defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 60 "
 defaults write com.apple.dock autohide -bool false
 defaults write com.apple.dock orientation -string "left"
 killall Dock
+
+# Menu bar clock
+defaults write com.apple.menuextra.clock ShowSeconds -bool true
+killall ControlCenter
 
 # Finder
 defaults write com.apple.finder AppleShowAllFiles -bool true
